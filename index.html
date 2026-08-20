@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tigre Photo Publisher</title>
+  <meta name="description" content="Личный инструмент фотографа Tigre Photo для подготовки и публикации контента в соцсетях." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #fafafa;
+      --panel: #fff;
+      --border: #ddd;
+      --link: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e8e8e8;
+        --muted: #aaa;
+        --bg: #121212;
+        --panel: #1c1c1c;
+        --border: #333;
+        --link: #8ab4f8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3rem;
+    }
+    h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 0.35rem; }
+    .tagline { color: var(--muted); margin: 0 0 1.5rem; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+    }
+    a { color: var(--link); }
+    ul { padding-left: 1.25rem; margin: 0.75rem 0; }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tigre Photo Publisher</h1>
+    <p class="tagline">Social Post Generator · личный инструмент фотографа</p>
+
+    <div class="panel">
+      <p>
+        <strong>Tigre Photo</strong> (<a href="https://www.instagram.com/tigre_photo/" rel="noopener">@tigre_photo</a>)
+        — портретный фотограф. Этот сайт описывает локальный инструмент для подготовки
+        текстов и публикации постов (Instagram, Threads, Pinterest).
+      </p>
+      <p>Приложение работает на компьютере владельца; публичной регистрации пользователей нет.</p>
+      <ul>
+        <li>генерация описаний к фото (локальный AI);</li>
+        <li>планировщик и Publisher на ПК;</li>
+        <li>публикация пинов в Pinterest через официальный API (по кнопке).</li>
+      </ul>
+      <p>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </p>
+      <p>
+        Контакт: <a href="mailto:k.tigre.android@gmail.com">k.tigre.android@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      © Tigre Photo · k-tigre/pin
+    </footer>
+  </main>
+</body>
+</html>
