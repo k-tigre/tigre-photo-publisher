@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tigre Photo — политика конфиденциальности</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #fafafa;
+      --panel: #fff;
+      --border: #ddd;
+      --link: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e8e8e8;
+        --muted: #aaa;
+        --bg: #121212;
+        --panel: #1c1c1c;
+        --border: #333;
+        --link: #8ab4f8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.5rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+    p, li { margin: 0.5rem 0; }
+    ul { padding-left: 1.25rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+    }
+    a { color: var(--link); }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .back { margin-bottom: 1rem; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="../">← Tigre Photo Publisher</a></p>
+    <h1>Tigre Photo — политика конфиденциальности</h1>
+    <p class="meta">Social Post Generator / PC Publisher · Tigre Photo · действует с 20.08.2026</p>
+
+    <div class="panel">
+      <p>
+        Настоящая политика описывает обработку данных в <strong>Social Post Generator</strong>
+        — локальном инструменте для подготовки и публикации контента фотографа
+        <strong>Tigre Photo</strong>
+        (<a href="https://www.instagram.com/tigre_photo/" rel="noopener">@tigre_photo</a>).
+      </p>
+      <p>
+        Инструмент предназначен для <strong>личного использования владельцем аккаунта</strong>.
+        Это не публичный онлайн-сервис: сторонние пользователи не регистрируются и не передают
+        нам данные через сайт.
+      </p>
+
+      <h2>Какие данные используются</h2>
+
+      <h3>Локально на вашем компьютере</h3>
+      <ul>
+        <li>фотографии и тексты постов в рабочих папках;</li>
+        <li>служебные SQLite-базы (статусы публикаций, кеш описаний);</li>
+        <li>настройки приложения, в том числе ссылка для пинов Pinterest;</li>
+        <li>OAuth-токены Pinterest в файле <code>pinterest_oauth.json</code> — только на вашем диске.</li>
+      </ul>
+
+      <h3>Передаётся в Pinterest (только по вашему действию)</h3>
+      <p>
+        При нажатии «В Pinterest» в PC Publisher на Pinterest API отправляются:
+        изображение, заголовок и описание пина, выбранная доска и ссылка (если задана).
+        Для входа и списка досок используется официальный OAuth Pinterest.
+      </p>
+      <p>
+        Правила Pinterest:
+        <a href="https://policy.pinterest.com/ru/privacy-policy" rel="noopener">политика конфиденциальности Pinterest</a>.
+      </p>
+
+      <h3>Опционально</h3>
+      <ul>
+        <li><strong>Ollama</strong> — обработка изображений локально на вашем ПК;</li>
+        <li><strong>Яндекс.Диск</strong> — если вы сами синхронизируете папки и базу; доступ есть только у вас.</li>
+      </ul>
+
+      <h2>Чего мы не делаем</h2>
+      <ul>
+        <li>не запрашиваем и не храним пароли Pinterest;</li>
+        <li>не продаём данные третьим лицам;</li>
+        <li>не храним ваши токены и контент на серверах разработчика.</li>
+      </ul>
+
+      <h2>Ваши права</h2>
+      <p>
+        Вы можете удалить токены через «Выйти» в Publisher, отозвать доступ приложения
+        в настройках Pinterest или удалить локальные файлы.
+      </p>
+
+      <h2>Контакты</h2>
+      <p>
+        <strong>Tigre Photo</strong><br />
+        Email: <a href="mailto:k.tigre.android@gmail.com">k.tigre.android@gmail.com</a><br />
+        Instagram: <a href="https://www.instagram.com/tigre_photo/" rel="noopener">@tigre_photo</a>
+      </p>
+
+      <p class="meta">
+        Мы можем обновлять эту страницу; актуальная версия всегда по этому адресу.
+      </p>
+    </div>
+
+    <footer>
+      Tigre Photo · Social Post Generator
+    </footer>
+  </main>
+</body>
+</html>
